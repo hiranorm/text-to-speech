@@ -1,0 +1,16 @@
+tensorflow-gpu==1.15.2
+librosa==0.8.0
+pysoundfile==0.9.0.post1
+falcon
+inflect
+audioread
+matplotlib
+numpy
+scipy
+tqdm
+Unidecode
+pyaudio
+sounddevice
+lws
+keras
+pyopenjtalk
